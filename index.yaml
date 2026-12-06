@@ -59,6 +59,19 @@ entries:
     version: 0.1.0
   tautulli:
   - apiVersion: v2
+    appVersion: v2.19.1
+    created: "2026-12-06T18:56:14.924715323Z"
+    description: Monitoring and tracking tool for Plex Media Server
+    digest: c151bbaab9217f95e772bba76918703970fea9b8ae6ef52eb24b78c95219426e
+    home: https://tautulli.com
+    name: tautulli
+    sources:
+    - https://github.com/Tautulli/Tautulli
+    type: application
+    urls:
+    - https://github.com/NotCybot/helm-charts/releases/download/tautulli-0.1.1/tautulli-0.1.1.tgz
+    version: 0.1.1
+  - apiVersion: v2
     appVersion: v2.18.2
     created: "2026-10-14T17:13:25.937652124Z"
     description: Monitoring and tracking tool for Plex Media Server
@@ -71,4 +84,4 @@ entries:
     urls:
     - https://github.com/NotCybot/helm-charts/releases/download/tautulli-0.1.0/tautulli-0.1.0.tgz
     version: 0.1.0
-generated: "2026-10-23T21:55:38.070626612Z"
+generated: "2026-12-06T18:56:14.924721442Z"
