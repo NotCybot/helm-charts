@@ -1,6 +1,6 @@
 image:
   repository: ghcr.io/p-adamiec/free-games-claimer-remaster
-  tag: v1.18
+  tag: v1.18@sha256:ca3a9d62fb894c4f4b03a05b0467d50144f6a084cf3a9844e4ee327fb8d604e6
   pullPolicy: IfNotPresent
 
 replicas: 1
