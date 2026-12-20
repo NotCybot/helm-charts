@@ -8,6 +8,13 @@
       "matchStrings": ["version:\\s(?<version>[^\\s]+)"]
     }
   ],
+  "packageRules": [
+    {
+      "description": "Chart.yaml appVersion regex has no digest group, so it cannot be pinned",
+      "matchManagers": ["custom.regex"],
+      "pinDigests": false
+    }
+  ],
   "customManagers": [
     {
       "customType": "regex",
