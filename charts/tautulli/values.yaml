@@ -1,6 +1,6 @@
 image:
   repository: tautulli/tautulli
-  tag: v2.19.1
+  tag: v2.19.2@sha256:ace097d989148687f565cf752fb587fba98e2fdda45448667e8ab3f95322b811
   pullPolicy: IfNotPresent
 
 # Plain environment variables, e.g. TZ: Europe/Berlin
